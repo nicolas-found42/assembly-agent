@@ -29,11 +29,11 @@
     "incident:report": "node scripts/incident.mjs"
   },
   "dependencies": {
-    "@fontsource/jetbrains-mono": "^5.3.0",
-    "@fontsource/vt323": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/vt323": "^5.3.1",
     "@highlightjs/cdn-assets": "^11.12.0",
-    "dompurify": "^3.4.15",
-    "marked": "^18.0.13"
+    "dompurify": "^3.5.1",
+    "marked": "^18.4.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.13.0",
